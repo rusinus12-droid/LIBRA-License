@@ -1,0 +1,40 @@
+LIBRA World Manager — 적용 고지 / License notice
+
+이 저작물(LIBRA World Manager 본체, 확장 플러그인, LibraLink SDK, 도구, 테스트,
+문서)은 LIBRA 라이선스 1.0을 따릅니다. 이 파일의 아래쪽에 전문을 싣습니다.
+
+Copyright (c) 2026 rusinus12-droid
+공식 원문: https://github.com/rusinus12-droid/LIBRA-License/blob/main/LICENSE-1.0.txt
+허가 요청: https://github.com/rusinus12-droid/LIBRA-License/issues
+
+추가 허가 (제7조)
+1. 확장 개발: README와 LibraLink SDK(sdk/libra-link.js)에 공개된 인터페이스로 이
+   저작물과 연동되는 독립 확장 플러그인을 만들 수 있습니다. 이 목적으로 README와
+   SDK를 읽는 것은 분석으로 보지 않습니다.
+2. SDK 포함 배포: 1의 확장에 SDK를 수정하지 않은 그대로 포함하여 배포할 수
+   있습니다. SDK의 저작권 표시와 고지를 유지해야 합니다.
+이 추가 허가는 SDK 밖의 부분에는 적용되지 않습니다.
+
+연동 저작물 (제3조)
+다른 사람이 만든 LIBRA용 서브 플러그인과 확장은 그 제작자의 저작물이며 이
+라이선스가 적용되지 않습니다. 그 안에 그대로 들어 있는 LibraLink SDK만 원작자의
+저작물로서 이 라이선스와 위 추가 허가를 따릅니다.
+
+이전 배포본 (제2조 2항)
+이 고지를 게시하기 전에 GNU Affero General Public License 3.0으로 배포된 판의
+사본(옛 LIBRA.js와 이 고지 이전의 커밋을 포함)은, 그 사본을 받은 사람에 대하여
+계속 AGPL-3.0을 따릅니다.
+
+──────────────────────────────────────────────────────────────────────────────
+This work (the LIBRA World Manager core, extension plugins, LibraLink SDK, tools,
+tests and documentation) is licensed under the LIBRA License 1.0, reproduced below.
+Additional permissions: anyone may build independent extensions through the
+LibraLink interfaces published in the README and the SDK, reading them for that
+purpose, and may ship the SDK unmodified inside such extensions with its notices
+kept; nothing else outside the SDK is covered. Extensions made by others are their
+makers' works and are not under this license, except the SDK copy they contain.
+Copies of editions distributed earlier under AGPL-3.0 stay under AGPL-3.0 for those
+who received them.
+──────────────────────────────────────────────────────────────────────────────
+
+(이 아래에 LICENSE-1.0.txt 전문을 그대로 붙입니다.)
